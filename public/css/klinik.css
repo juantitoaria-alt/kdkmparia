@@ -1,0 +1,595 @@
+/* ===== KLINIK ARIA - CSS UTAMA ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --kuning-utama: #F5B800;
+    --kuning-gelap: #D4A000;
+    --kuning-muda: #FFF8E1;
+    --kuning-terang: #FFFDE7;
+    --hitam-elegan: #1A1A1A;
+    --abu-teks: #555555;
+    --abu-muda: #F8F9FA;
+    --putih: #FFFFFF;
+    --border-ringan: #E8E8E8;
+    --shadow: 0 4px 20px rgba(245, 184, 0, 0.15);
+    --shadow-hover: 0 8px 30px rgba(245, 184, 0, 0.25);
+    --radius: 12px;
+    --radius-besar: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--hitam-elegan);
+    background: var(--putih);
+    line-height: 1.7;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-klinik {
+    background: var(--putih);
+    padding: 0 0;
+    border-bottom: 2px solid var(--kuning-utama);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--kuning-utama);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.logo-teks h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--hitam-elegan);
+    line-height: 1.1;
+}
+
+.logo-teks span {
+    font-size: 11px;
+    color: var(--abu-teks);
+    font-weight: 400;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 8px;
+    align-items: center;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--abu-teks);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.aktif {
+    background: var(--kuning-muda);
+    color: var(--hitam-elegan);
+}
+
+.btn-daftar {
+    background: var(--kuning-utama) !important;
+    color: var(--hitam-elegan) !important;
+    font-weight: 600 !important;
+    padding: 10px 22px !important;
+    border-radius: 8px !important;
+}
+
+.btn-daftar:hover {
+    background: var(--kuning-gelap) !important;
+    transform: translateY(-1px);
+}
+
+/* ===== HERO ===== */
+.hero-section {
+    background: linear-gradient(135deg, var(--kuning-terang) 0%, var(--kuning-muda) 50%, var(--putih) 100%);
+    padding: 80px 24px;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: var(--kuning-utama);
+    color: var(--hitam-elegan);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-teks h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--hitam-elegan);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-teks h2 span {
+    color: var(--kuning-gelap);
+}
+
+.hero-teks p {
+    font-size: 16px;
+    color: var(--abu-teks);
+    margin-bottom: 32px;
+    max-width: 440px;
+}
+
+.hero-tombol {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-primer {
+    display: inline-block;
+    background: var(--kuning-utama);
+    color: var(--hitam-elegan);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: var(--radius);
+    transition: all 0.2s;
+    border: 2px solid var(--kuning-utama);
+}
+
+.btn-primer:hover {
+    background: var(--kuning-gelap);
+    border-color: var(--kuning-gelap);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.btn-sekunder {
+    display: inline-block;
+    background: transparent;
+    color: var(--hitam-elegan);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 14px 32px;
+    border-radius: var(--radius);
+    border: 2px solid var(--hitam-elegan);
+    transition: all 0.2s;
+}
+
+.btn-sekunder:hover {
+    background: var(--hitam-elegan);
+    color: var(--putih);
+    transform: translateY(-2px);
+}
+
+.hero-gambar {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-ilustrasi {
+    width: 100%;
+    max-width: 420px;
+    background: var(--putih);
+    border-radius: var(--radius-besar);
+    padding: 32px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-ringan);
+}
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.stat-item {
+    background: var(--kuning-muda);
+    border-radius: var(--radius);
+    padding: 20px;
+    text-align: center;
+}
+
+.stat-angka {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--kuning-gelap);
+}
+
+.stat-label {
+    font-size: 12px;
+    color: var(--abu-teks);
+    margin-top: 4px;
+}
+
+/* ===== SECTION UMUM ===== */
+.section {
+    padding: 80px 24px;
+}
+
+.section-abu {
+    background: var(--abu-muda);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-label {
+    display: inline-block;
+    background: var(--kuning-muda);
+    color: var(--kuning-gelap);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid var(--kuning-utama);
+}
+
+.section-judul {
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--hitam-elegan);
+    margin-bottom: 14px;
+}
+
+.section-deskripsi {
+    font-size: 15px;
+    color: var(--abu-teks);
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+/* ===== LAYANAN CARD ===== */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card-layanan {
+    background: var(--putih);
+    border-radius: var(--radius-besar);
+    padding: 32px 24px;
+    border: 1px solid var(--border-ringan);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.card-layanan:hover {
+    border-color: var(--kuning-utama);
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+.ikon-layanan {
+    width: 60px;
+    height: 60px;
+    background: var(--kuning-muda);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    transition: background 0.2s;
+}
+
+.card-layanan:hover .ikon-layanan {
+    background: var(--kuning-utama);
+}
+
+.card-layanan h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--hitam-elegan);
+    margin-bottom: 10px;
+}
+
+.card-layanan p {
+    font-size: 13px;
+    color: var(--abu-teks);
+    line-height: 1.6;
+}
+
+/* ===== DOKTER CARD ===== */
+.card-dokter {
+    background: var(--putih);
+    border-radius: var(--radius-besar);
+    overflow: hidden;
+    border: 1px solid var(--border-ringan);
+    transition: all 0.3s;
+}
+
+.card-dokter:hover {
+    border-color: var(--kuning-utama);
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+.foto-dokter {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, var(--kuning-muda), var(--kuning-utama));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+}
+
+.info-dokter {
+    padding: 20px;
+}
+
+.info-dokter h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--hitam-elegan);
+    margin-bottom: 4px;
+}
+
+.spesialis-badge {
+    display: inline-block;
+    background: var(--kuning-muda);
+    color: var(--kuning-gelap);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    border: 1px solid var(--kuning-utama);
+}
+
+.jadwal-dokter {
+    font-size: 12px;
+    color: var(--abu-teks);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ===== FORM KONTAK ===== */
+.form-klinik {
+    background: var(--putih);
+    border-radius: var(--radius-besar);
+    padding: 40px;
+    border: 1px solid var(--border-ringan);
+    box-shadow: var(--shadow);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--hitam-elegan);
+    margin-bottom: 8px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid var(--border-ringan);
+    border-radius: var(--radius);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: var(--hitam-elegan);
+    background: var(--putih);
+    transition: border-color 0.2s;
+    outline: none;
+}
+
+.form-control:focus {
+    border-color: var(--kuning-utama);
+}
+
+.form-control::placeholder {
+    color: #BBBBBB;
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: var(--kuning-utama);
+    color: var(--hitam-elegan);
+    border: none;
+    border-radius: var(--radius);
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-submit:hover {
+    background: var(--kuning-gelap);
+    transform: translateY(-1px);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--hitam-elegan);
+    color: var(--putih);
+    padding: 60px 24px 30px;
+}
+
+.footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--kuning-utama);
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    font-size: 13px;
+    color: #999;
+    line-height: 1.7;
+}
+
+.footer-kolom h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--putih);
+    margin-bottom: 16px;
+}
+
+.footer-kolom ul {
+    list-style: none;
+}
+
+.footer-kolom ul li {
+    margin-bottom: 10px;
+}
+
+.footer-kolom ul li a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #999;
+    transition: color 0.2s;
+}
+
+.footer-kolom ul li a:hover {
+    color: var(--kuning-utama);
+}
+
+.footer-bawah {
+    border-top: 1px solid #333;
+    padding-top: 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-teks h2 { font-size: 32px; }
+    .grid-3 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .nav-menu { display: none; }
+    .hero-gambar { display: none; }
+}
+
+/* ===== KONTAK INFO ===== */
+.kontak-info-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 20px;
+    background: var(--putih);
+    border-radius: var(--radius);
+    border: 1px solid var(--border-ringan);
+    margin-bottom: 16px;
+}
+
+.kontak-ikon {
+    width: 46px;
+    height: 46px;
+    background: var(--kuning-muda);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.kontak-detail h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--hitam-elegan);
+    margin-bottom: 4px;
+}
+
+.kontak-detail p {
+    font-size: 13px;
+    color: var(--abu-teks);
+}
